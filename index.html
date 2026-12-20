@@ -404,7 +404,7 @@ function parseResults(body) {
  });
 }
 async function loadLiveResults(){
- const url=new URL('./results.csv',location.href);
+ const url=new URL('https://docs.google.com/spreadsheets/d/1Qy6JaWL3TdmhDW_qHFKjPvH9xMajMjciRsCLMx0cr04/export?format=csv&gid=27112027');
  url.searchParams.set('cachebust',Date.now());
  const response=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(20000)});
  if(!response.ok) throw Error('HTTP '+response.status);
